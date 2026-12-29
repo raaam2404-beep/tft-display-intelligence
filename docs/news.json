@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:00:29.207409+00:00",
+  "updated": "2026-12-29T18:10:46.719508+00:00",
   "articles": [
     {
       "id": "8b9d5e6ad9aa669b11",
@@ -7,15 +7,12 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOWpXc2lnNjd5LTFSc1dUR3lzYlNIWHlxcFZuNHdIYUU5dExFS01YT3BIYVR4ZVctYXNNOW1fRW5RQ2dRSWl5aEtoRWEtdHppbURDQXdmZnR0VzZuY3ZqeHN2cmVfSXZxNFRlMFVzX1V6d21wMHdIZDVzdFRSdVlpUEg3WV9MSXY1RC1zcUZqaVRHbTlFdG1jX0RnWEljTV9I?oc=5",
       "category": "MicroLED",
       "source": "Trusted Reviews",
-      "published": "2026-12-29T17:00:00+00:00"
-    },
-    {
-      "id": "b5237dcd59962567ac",
-      "title": "Dixon Technologies calls off proposed JV with China’s HKC - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzFxOEtFaHM2QWl6d2dRTC1EQTRGRUl1ZmJ0U09NNDJ6YjllQXNJOWhZX3RtajducVRKLUw1MEJHSDl1SE0yUHdHZlFTSDVVUzc0UkVma0NJRGpoMC1Xa0xwUWpsZ3FTX1E4MExJWDdMeS1xY1Zvd0FaSXNOZkpveGR6UDJ6TnBCWkdSNElIb0gzNzBQOUFFaTZ4ZzNaQWJESDlCUW5wcVZaeGZFQzlFQ3dPVHMxalHSAb4BQVVfeXFMTnF5WEpwbEpGYjRMTnFjWVRBS3NHWmFORUkzYlIzQkdwcDVORHJaeXhoZmwwSDIzYXp1Wk44STYyWm9TblllRU80LUhJUWFJSXBfOVZaZHlVTkVZNUJ4RzNnZHRjckljdlpRWFh6Y2VuU25VUnM3ZzBDQnVSX0NZbVNvSnBPeFNNMVpIcExzc09TMXFaa3hZU05wVEtJNnZCU3R5S0VsaVFqZTZqVHM3dUlSU1Qwb2t1aFAyemphUQ?oc=5",
-      "category": "TFT & LCD",
-      "source": "The Financial Express",
-      "published": "2026-12-29T16:57:04+00:00"
+      "published": "2026-12-29T17:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to brightness, contrast and backlight architecture.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "f68a33fd36a002c11c",
@@ -23,7 +20,12 @@
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaGxWX0U2blBkUkJPQjlza1Z2VktINmNkZXZNTUExNVM4Z1JjQVBGbTVkendJYXQ3XzRUZnR1RWJEeWkyYUJjN0NPamJiS2xHaXJfWTV0WUdvUzRPd2xSaEhPY1hqSlM3RG5femYyQWJ6X0NGdkRWYVR4OWVHcDNXT2l1RWVHZFJQTXVIV19SZkxfODVZLUo0Z19Ib0Y1dndfbFhZWkk4MGhHQkVybFozY0VjN3ZZMi1hM2U1WWtYQ2dnOHhwOGp3T3B6aHRpVGV1Wl9XUk9WamhnbU1wQ3NWXzR6ZFNEUVVCWFJzV25fM3hseVlvSlUyTtIB_gFBVV95cUxOQ2xWSUJjTFpfV2o0UUZHTlYwaEw0clNtTnpmd0JoMTZzYklnb1MtMWoxT1lqNVRqdlBzZmRVRXVrbDFSMkM2ajgtSHdkaWtRZTE1WjZDeldfT1hQckxKZEg4d2tSdl9pbXZWOERIOTlWU1UwWTgtaGpLaXRBNTVPRXdTTE5zLUktVF92UlJESEFjNXJjN2pITVdqNEJsRmdfWU1nLUdtcW1jbXlvUWtHcjR3Zmg2ZW1QR2VKWnQzT0pRLXhFQkxraGZaYXZ2WERnY2UwdzRRVVYxdlJoMElXR1NQcm9yVUhVYlFNN1NMbXV3WjdoNG5mMDk0dGpuQQ?oc=5",
       "category": "TFT & LCD",
       "source": "Moneycontrol.com",
-      "published": "2026-12-29T16:00:30+00:00"
+      "published": "2026-12-29T16:00:30+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to display supply chain and manufacturing capability.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "74a4583010cb03b320",
@@ -31,15 +33,38 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejVXQ2RBT1ZlSmVwWTVfUXNGd1V0b2lMN0VSNkdZRC1Qd3hFWFJXeDk5Y1F4TkU3cmFMblVoNU0xeThxZUFmZlh4OUFVOVM1SUdGZExnRmo1cnZndjd2Tk8wQXI1ajFpVERvVlYtM1ZETC1RaUFVQzRkZXNJV1ZySV9fVG81VlYzV3oydHFHTWN6RXNSbG5ZdklJWnN2VDEyc2NlcndVcHM2YlZpNlQ5aWNkZHE?oc=5",
       "category": "TFT & LCD",
       "source": "DriveSpark",
-      "published": "2026-12-29T12:12:46+00:00"
+      "published": "2026-12-29T12:12:46+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "37877cee733b45816d",
-      "title": "Honor Expands X7e Series With New 5G Model and 8,100mAh Battery - TechJuice",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2J1QXBGb1FuZ1VaZVZKY2VxT2x1V25FaU14MzAybmZCb3dFMDNHU0JfdnZGUlNGczJDbmFMMVM5Ul85TkFla1F2ZWVvTWdCVGwtTDJqZTJkUUtsS08zb2xZZWVjb2xTOGN3SVlxdUJCSklZaThBRnFoQi13MWFrbFRiLWRCc3dOUVdfU0xZeDE4Zw?oc=5",
+      "id": "759839525f1d2a784a",
+      "title": "Samsung Display Announce New QD-OLED Panels Reaching Up to 1,100Hz and 5K - TFTCentral",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQVV5OUtEbEVmSm9Sa0ZmSEY2dGVxVWVvbmlWSDZtMnFOWTQ3cDJ5eEVnVkp3ejB0eEZQbWRaejlyai1SUTNxQ3VCOU5WLU1DY0VCTG50SjQ3NEhfekM1LXB4NGNNZTM0TnVLOXBCX0tOaXZBTjJwVzlzUDlrSGVHZG5DSVZlV1h4RnNyUS1tc1MxUmRkcWNpcWFNWHpxXzdfLTlldg?oc=5",
       "category": "TFT & LCD",
-      "source": "TechJuice",
-      "published": "2026-12-29T09:50:42+00:00"
+      "source": "TFTCentral",
+      "published": "2026-12-29T09:38:05+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "5fce11a7240afec252",
+      "title": "Samsung Display Signs First AR Glass MOU with Everysight, Aiming to Break Into Market with RGB OLEDoS - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmMlZLYlFDeEhMWUpFQ1hlelgzS1phX1RrZmhXcy04dzlTNGstNmZuMng0NXhjVnFuY2xEVFlmbXJpQTdpMWhlcWk2VEhfdGFQcmtsd2V6akE5X1d3cWhjTy1McjRzeERnV3QxeFgzQlhwbDdQNmc?oc=5",
+      "category": "TFT & LCD",
+      "source": "BigGo Finance",
+      "published": "2026-12-29T00:05:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "1385a1e9291c28a855",
@@ -47,7 +72,12 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwMDB1ZFFFbU1uZlVuMTFrMnZVM3U1Z3J5RmlQMkl4OU1pb29XSzBGdUEtRjBJLUlMbk5LS09jdmN3enpFeDRNUllRcl9pRTh5R3JSUVhfTUZCb2NLWExOcFktQzIyNWd4UFE1QVJmWTRmZw?oc=5",
       "category": "MicroLED",
       "source": "stupidDOPE",
-      "published": "2026-12-28T23:40:07+00:00"
+      "published": "2026-12-28T23:40:07+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to display technology development; review the source for details.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "2dd94c991bb7f53d47",
@@ -55,23 +85,116 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdDV3VXF4aXU0dnZQWDJTNkpaN0pTTnhoZWxtdWt5MG1WYm1oU2FiNWdNRkFGNUZtWUFTa0F2MjV2cGZIRnRuNzFsMWlpcFRlUU5xRXk1Y0xja0ZCZ0I2dXlScVpybEU0RkozT3ZkeFlsS0c5ZzJVSlN6SFFQeXkyY3F1X3RjSm9jd1RnS21QV293NjE3TDlzTkt2TGZiMlNmVlI5SFZNdVRoTjExdTBRWU5ReUN2MmhsM3B6enhVQQ?oc=5",
       "category": "TFT & LCD",
       "source": "PRLog",
-      "published": "2026-12-28T15:52:20+00:00"
+      "published": "2026-12-28T15:52:20+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to display technology development; review the source for details.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "b1c5948342b3b07341",
-      "title": "Big-screen experience, travel-friendly design: Compact tablets I’d shortlist for reading on the go | Technology News\n(HT Tech) - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQW9XQmRoMVhzWGlmWENnOVdEb1BwMmIwb1gwbHpwcXRTUk9rbGUybnEzOWJ0OVlsUENCQ2xCMXFvMVRlVVM2S3Y0STlvX0VPYnFnMFBtZDZhclUxX3RsOG01c21KRFlLcmtuNmQySXZoYVdDSDBYb3VNazFmWTFGTGZVMFB1cXlWeWlnemNxZGloOV9zQy1FWTByNTZGaVgtemJ3MnFhSUxkOUVuR0dLSklfa01UWUVmVlFiMHpCYWxWMHNtM1hZSTNkNF9IVUotZ2xzQWNET2VCbG9HRVJldFJBMm9OVTB4dTAydkExd9IB9AFBVV95cUxQWk1iSWo5WDYtTGlvVU03OEVxcjU5dG1UekRraHJoenZIc080dS1vSDV4OXdsSEp5bjAzZ1U3S3RybVpTR2xZOTUwR2t0YVVNWWhMdFNjYkg4bnVXN2s3RkNNMTJJTjdRYjVOd040QU1pcDVOYkVWZjM4SloyMUVtMDJ5Q2sxa2RxM25vUm1leEtCNHBkNXpqNFBZbmdlb2N3NVRWR01ZdFBNTkJrT2pVY09BYkVyMHRUQTdPeEREc0xFY3ZnandPSGlTZnVkMFVyU0pBTGFkdDMzaW0zamdsTENUVTgzRGYwenktbk43TUpHbmNN?oc=5",
+      "id": "243419f017c12b9109",
+      "title": "Holitech USA - Display component engineering - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jRTZKMHVlTUZYdXVXRVJQQlRldDRiMGRubDRka2ZPWm5YOXNWTE1FQmIyVW5kcGV4RzYwVHhLM0ExRzBEUXA0?oc=5",
       "category": "TFT & LCD",
-      "source": "Hindustan Times",
-      "published": "2026-12-28T14:53:13+00:00"
+      "source": "yespress.io",
+      "published": "2026-12-28T05:45:45+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to display technology development; review the source for details.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "76790505cb62dccd55",
-      "title": "Foldable Smartphone Market Size to Reach USD 57.40 Billion by 2033 at 11.34% CAGR, Driven by Demand for Larger, More Portable Screens - Verified Market Research® - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNODdRSkZEUmNJZkhBdnhZNzNtR01rUzBJY3BFX3Vyc2M5SllzLXd4R3FITmEyV0g5SmdjV1lEZUNmN1FQb1hhbzNYZUQ1bl9zUXBxZ3ZKTU1XOXhOMEhSVngxanJKTDJrS1hRT1dJN3plUUJMR1dzSGhvWTZqdDBUZEpEVTdSWm9Ia0h2eGg3SUFGYTM5RlpWNEZfT3poQnFBMHM4RUpnMXJ4SjVZYmdZYmtVYzVtZFllaHNoU1dLR2hwRUhUTGRFMGpmbkoyNlNVOVNJZ3FsVW9ibHhieGVrUl9vQWFkTFpmXzZydDdqdVNadlh2TW5hd01oMTlvNU51dDFjTGFrb3lZYkxDUkJYMjdNaW9meGNMMmpHSlpMQzNoSmlFMURINnhuUWFwTnJKN1JBREZvZ3NTVmttTUdRZzZ0T0pFdUZEX1dlc3N1aWtBRGdhd2c?oc=5",
-      "category": "OLED",
-      "source": "Business Insider",
-      "published": "2026-12-27T18:35:00+00:00"
+      "id": "9f139d42affe328291",
+      "title": "Samsung Display's 1,100Hz QD-OLED and 5K Gaming Monitor Panels Put GPUs on Notice at CES 2027 - eCoustics",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWHVTT3dqX3JiRlA3cXBTdnBKbVd4T0lQZ19JWHBaYjVpbFJ0dzhCbFhWdndVSjFOX1J5c3pDb0otdUk2LWJPeThONVNCcGFtSHJiVkNkY3JXNElKZFdjMTRqY3Z0U3NfMS1paURDdmg0RDE0Ql92NDNETW5QUjVLOUlkb29kOHlGWlN3MjljZHo?oc=5",
+      "category": "TFT & LCD",
+      "source": "eCoustics",
+      "published": "2026-12-28T05:33:03+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "2b5c0547edc14bb491",
+      "title": "Global display market to see flat growth in 2027 as cost pressures mount - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJRVpfV3FZc2VwdEFHSVdqY1RHa3BLVV9saDFOcnVPVVc3NnFzR0hqQU1obTZMek9DbDBHR3JmYUdfbUlsOVNVY2QyRV9oT3JjV2RCem9LVHd6dUwyOUtHMzZBRFVuSzl6bjdwVE5jcVk3TW1zcXF0QVNB0gGOAUFVX3lxTE95dmJsSnI3WXZKeThmaFNIMkttc3d6YmtJQkZfTTNQcTRKVl9iRnhtcDR2bHpLOXNlaEg2NHg5ZmVwWDU2d0JFYmpkc1pDbUdOaDhYd3JfWWZMNXNQUTE1N21PMlF1ODlfN1gzYmNicGRuSjczUDRHZlZZN3Z1ZEhTMkFIVkk1NUg2cWhXd1E?oc=5",
+      "category": "TFT & LCD",
+      "source": "Chosunbiz",
+      "published": "2026-12-28T04:42:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to display technology development; review the source for details.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "9ce01c9356acb0f983",
+      "title": "The Samsung Display QD-OLED 27-inch achieves 1100Hz: a gaming panel with Dual Mode 600Hz at QHD resolution. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmlUbFcyNkcwbzdMckZkZ3dHa1Y5QlhDd1JVaFVaZ3FrQm9xX1FrMmtDa21GVEVXVlJNZVR1NjdWa0U1NW1pRGRKTEhmZi0ybWM2TG95b1NlR1JJUlRfWGFRdVZ3aFRPcDEtWG5fYTJ1Yzl4cDN2UjRjS1BIZUdRMEQzeHZnY1VEZDNOMndTQ0hfTTFqWW9JR2JMTllCTmJTb3JveGhXZ1VLQzNFdFdvbks1eXkxZkxyMFZwVXlDSQ?oc=5",
+      "category": "TFT & LCD",
+      "source": "Vietnam.vn",
+      "published": "2026-12-27T15:45:06+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "64b3f63da5b71f975f",
+      "title": "Samsung Display to Show an OLED Monitor Panel With a 1,100 Hz Refresh Rate at CES 2027 - Mezha",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWZVUHNxdVNJeFUycDZsSmlPeUhvaEZ1STRnOVdZMXcyRmFlTWpUR01pVkZiNmRta3BkTzdFWXd1aGJNUW82RDV3S3JOSmNXSnRqTmFrLVMyX2g5RUJ0SG5ySGxKQl8xaV81cWtNRW84TjdHYU1jcHhjY0UyaUpZcVdObGVfQVlVR2RrMHNrOW9MQWt2TmFSQjVlNEtNcWoxWG5yM2530gGrAUFVX3lxTFBXRVFrLTUyTFFYTzhJVXVUbWVvSjFvWFdRMzVVS01vVFpoa0xzUzdUR1Y1cjlwWTN0NGJDc2dtU0RQWFZLV19vYlJpOGN3TnhWNThVS2pNM3N4Y0ZQX1drWjFqdW1MSFRPTHZYUm0yTkt6c2ZwcmI0YkVtd3dWbmxwZ05ndmVLbXhMS3loRzY2eU5OMTBPYzFkUkVLcFhiTlJNODdxZ3dQcU1tNA?oc=5",
+      "category": "TFT & LCD",
+      "source": "Mezha",
+      "published": "2026-12-27T12:44:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "17a91e87fdf1029d5d",
+      "title": "You May Soon Have One Less Reason to Pay for an iPad Pro as the Next iPad Air’s OLED Screens Go Into Mass Production - Gotechtor",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJS3lLV2l1NlVQcXQzVEVpbUdOWVFxZFBvUklVNlB3am9QbUhzcHpCNFB4cTJIWkdrb1QzcTRZTTc3czZaV3hlb3RONms3QmZzcXdzODhTVGFsVUhzbmprYUMxU01uSk14czAwQVFvSm92bW9nRi1z?oc=5",
+      "category": "TFT & LCD",
+      "source": "Gotechtor",
+      "published": "2026-12-27T12:11:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "ac71c6b29c2c999e0c",
+      "title": "Samsung Display, LG Display square off with giant OLED panels ahead of CES 2027 - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aYU1DMzVUc2IzRWdxUXRVQjF6VmFYbTVZMjJkRGZDN3ZLTEZXWV80VnZBZGZjMVpHdmI1ZHJrMFBnMDJuRGdVMmJZSWVJc1k5V2d5czNR?oc=5",
+      "category": "TFT & LCD",
+      "source": "헤럴드경제",
+      "published": "2026-12-26T22:30:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "57ac018a2c7521f592",
+      "title": "Samsung Display 5,200-Nit QD-OLED TV Panel at CES 2027 - Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR2pKRUI5UTEtRGlIVFViT19RYjZoLW1xVlJ6LUwwdXowb3IydFhCd0pGa0VWN3dLZ2Q3bDd5dDZXc2RLSVVNd1BvU1UyeGJxaENRVzQtNVpSN1E5R3JaU1FPNFFzRGN3VjNnVEdzRGZwWXhKOEhNX3JPOGJuelRoVVpmRQ?oc=5",
+      "category": "TFT & LCD",
+      "source": "Hardware Busters",
+      "published": "2026-12-26T08:30:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "731186dfe0e5cb1132",
@@ -79,7 +202,25 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2VtMjJ1TGdLQTJSd3Y2XzdDcTFnclc1emdHeTA5X1BRU3FUOG0tWUdDbDE1cFZ4eF82bGh2VUxSZUZZSXVadjVWSHNNT3BZUHBrcFVsVk9ySzh4c0s4d2Y2SllSbmUxT2NoYkZZM0NZdjVnSWFLZW91emhxVE85QlhvVlExT2Fpc2w3WDl2SnYwLW9iMTNDWjJUdVhPRmxJdE1nLThveS1BejRFM1J4ck9aRE5pT1hDWWltag?oc=5",
       "category": "Automotive",
       "source": "Independent Newspaper Nigeria",
-      "published": "2026-12-25T15:31:58+00:00"
+      "published": "2026-12-25T15:31:58+00:00",
+      "priority": "Medium",
+      "relevance_score": 60,
+      "technical_insight": "Potential relevance to automotive display integration and operating requirements.",
+      "automotive_relevance": "High",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "5f37b892f39af48fed",
+      "title": "Samsung Display Brings an 83-Inch QD-OLED and a 5,200-Nit Peak Claim to CES 2027 - Gizmo Times",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM1RjbVNVY2xWcDhNdkZTZ1cxOVVoSVB3M3lyaERtY0tWekFVc2RRSXNSeEktZ2k2UEtWc3hfRnJRZGNNLXBSZ1FGejhuZWJld1A2S0pkMDZ2YW5JMTZoUlE5Rm9jd2FXSTF4eWswSmJsekFfMnp6Z1hTU09PUGhwZ3JMY2ctSGJjdVB3ejZkZzBMdw?oc=5",
+      "category": "TFT & LCD",
+      "source": "Gizmo Times",
+      "published": "2026-12-25T14:07:37+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "6fb8cee0918dc497d6",
@@ -87,7 +228,12 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWNTODBPNGJ6cElqRmp0R3g1U0R2NmxfaE05bmd2aS1lOFJHQ1VZU24tZ1BLWmdUc09NSjdHM2l2eUZEN3c5Um1aMDVST19uVFdLc2drazJhNU1IbnlOUG9wVi15TV81WktxV1N1WHRWSEdlMW1Jd0FEVklCOFQ0YVNiWmtJQzJEbXM5T2RFN1VRamZCNnpZSjByX3pySXJn?oc=5",
       "category": "OLED",
       "source": "Andro-News",
-      "published": "2026-12-25T12:54:16+00:00"
+      "published": "2026-12-25T12:54:16+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "60525c0d9fed86cb90",
@@ -95,15 +241,12 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHI2cmd3WWkyNFNhaGwzazFOVTVXQXVDeFRmbWRwRTB5OHpGNVRqU1RWdWpNeU1oRnRVR0pXVTFNWm5IeF9ieHFTZU9ISnlEMjZBdjVUQ0JGOUVXYTA0QnpTelZBRFRaZHl0SGJCZ1RTdDNSRnBTTUtfSFVLcmk1eFI0bVQ5T01sQVRPMzl3?oc=5",
       "category": "MicroLED",
       "source": "TechRadar",
-      "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "id": "1648814e3917c3d1b5",
-      "title": "Pioneer and CarUX to Exhibit Together for First Time at CES 2027, Showcasing Integrated In-Vehicle Experience - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Yk1jclNBUlZIX3JSMGt0TGo5dmJoemRSMEpWTjBXN3JqRDJ5cFlDY3dXSXVQRko4SDZleDU5WGpWZW9IQzRoRVZxMWdISFdhT0pLcHQzS1pxWFphZWdTRkNkMTEzLW1JVV95Z3phMTNvYWlydVE?oc=5",
-      "category": "Automotive",
-      "source": "BigGo Finance",
-      "published": "2026-12-25T10:05:00+00:00"
+      "published": "2026-12-25T12:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "a2b08963ae0aadec71",
@@ -111,7 +254,12 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmZaOUlxeDlmSEFQcFU4R280b0pXMkpQXy1HYkxBcG1FeUZYSEZ6RmI3dFltbkJtWHNZa3l1anJHTndHMDgwTVNwR01ONThxVXlzODBvVUNXTlVhZzRRdFFfUTFoeXJKXzBTNTlxVi1icUU3WGxOZEhhU0VQNGJFSmpjNnNsMmdlTWlVLV93?oc=5",
       "category": "OLED",
       "source": "Borneo Bulletin",
-      "published": "2026-12-25T04:30:32+00:00"
+      "published": "2026-12-25T04:30:32+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "bb192ebc4c306be4a6",
@@ -119,7 +267,12 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRVh4aThVYWxyZTduVzRtR05VT1RSbUpnT2pKLUZmS1pyNGIwNUw2SWFWTzV0aGw5RFYwY2VJM3VSS2VsZTIwcTlpRXlqeHJ4NVRiYmNlNlFMYXdJcWduRmxwYW9FRWNWX1RUZzNWYl9kNG1vNXFWSm1rNEpJbjBKN3FDT19Fdmpud25rNzVHVlQ0MG1hbXBVZnBMaU5IMl90Z20weTFJQQ?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-25T04:00:06+00:00"
+      "published": "2026-12-25T04:00:06+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "6fbe43814f80e3e8a2",
@@ -127,31 +280,12 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zXzZoVVkzSUI2eTN6WWpCVEVIeUlRc1pUWGFWLXFfS202OENObVlTX2hfY2FGMElITUdTVng3U2t6TmVEREJLamJCQ25vX1M5dXRxX2lCeUF5N0ZtZ0kxY241d1laczFvVUppLUNGR0tLcU1sd3R4em1VallJUQ?oc=5",
       "category": "OLED",
       "source": "China Daily",
-      "published": "2026-12-25T00:01:38+00:00"
-    },
-    {
-      "id": "a10347b39647bf989b",
-      "title": "Samsung Teases Next-Gen TV Lineup for 2027 - techbarrista.com",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ucm5PTEtQX2N3T2VKRDBPSDBqOENuRHl4Y3Q5UHNpampUcXFqQWh3YUFSVy1ZTVlOdGNlNTVLQ3hpanlrWFNnS1U5eGM0bVBrc3pmeUlPZi1SZTZXc0dBMXZR?oc=5",
-      "category": "MicroLED",
-      "source": "techbarrista.com",
-      "published": "2026-12-25T00:00:00+00:00"
-    },
-    {
-      "id": "fbd86542390ede69e3",
-      "title": "Honor X7e Plus Goes Official With 8,100mAh Battery and 45W Charging - TechJuice",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNkoyeWhGcGhZdHplYnd3YWxnTTB3amtuQnEwdU9ZQ3RYdnpFdXVCYUJJdDhyaGFIWmRaVUdrVzhYbjN5U1hqdF9kaXViWl9SSVdhWENXM0daTUdkZUZhM1dVUHZvRGlTa0x2bXVseDFmODUyZkZzRm1lMVZDN0gwQmRrN1VsNERRN2NRRHlMaUR6SDZ5emdj?oc=5",
-      "category": "TFT & LCD",
-      "source": "TechJuice",
-      "published": "2026-12-24T17:39:56+00:00"
-    },
-    {
-      "id": "02f0b7637ef359848d",
-      "title": "Huyssen Power Introduces Advanced 100kW DC Programmable Power Supply Solutions for Global Markets - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLUNEUW53THZYY2d0Y1ZfZFRyMDZQZmRQWkJmc2tJbGJGZld2enFHdVB2b2xnT0xjMW9DVlQ4WlJpeXVnakhrdzVkXzZCVGViay0tMldkLUM5b19fcDBtOGlrWFFwNlJrRGpXaERnaDBqTWo3dGFXSTJOSTE0TU9SQTBzbkNxMjFQa2dHU1hSYmxIeGdYOTlEaTJoSzJBa2xVNzBCa3c3TmZ1SllDQ0h2WDlTdHJKT0NGVmhGeWcxcDJpMnBMSlVhMXF4M3REN1ltQlR0NDNDanNCNHYwOVdLYU1ZdVBCaW1t?oc=5",
-      "category": "TFT & LCD",
-      "source": "The Detroit News",
-      "published": "2026-12-24T14:32:06+00:00"
+      "published": "2026-12-25T00:01:38+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "e9aee5d4ed71061255",
@@ -159,7 +293,12 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ283VXNIRnkwLUQxdm9JUWxDRzRXcXFLdF9vemNET2VhQURqY2hvZG1BWnpKdTQyeHY1Vkt5TTNXRm1hU2Q0d1pJM2JDdHM0SDVXWW5JeDhTNFhpbzF0NGg1Qk1QTTY3TkdZTUdwNFdrUmtDWUJrR012UERvY3JkdGFvWWRwMkZpNXhKazdHZWZGN09pdFd2YWZmNGI3eDQ2Zy1ib2xYcXY1Mm5KN2JhVG5oa3V5aUtk?oc=5",
       "category": "TFT & LCD",
       "source": "BBC TopGear India",
-      "published": "2026-12-24T08:45:10+00:00"
+      "published": "2026-12-24T08:45:10+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "6da2c9268ce21c9c7e",
@@ -167,15 +306,38 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tNTQ5VHFwUnl4TkFIM2VBNHZ1ZlpYanVoRUhpX1FzUlpFb3R0SGtQVkpJdTA0QkZuMFY4SmY4U1otaHY5cVp1ZkJmSHY?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-24T08:00:00+00:00"
+      "published": "2026-12-24T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "f22f486e15d4cc470f",
-      "title": "New Bajaj Pulsar NS125 Launched in India: Check New Features, Variants and Prices - UdaipurTimes.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTndTZVVCUjNvaVliYzBkQVpmZGpXYi1xU2FNNUV6cV9MN2syelNDQTFTaGxMSXVwOVlLdjZGZjFBdF96d2JXZktCX1JhTjRGTDgteTBEV0V4SUk1WlJ3MW55YXNuOUVtU1N5Sy1fN0p3V2pnM3NXT1RyeDdKTWNCTlpiX1lGWExfazBGZ2VkM3ZyNkpBUjVieUdpTUN6M21GOHZlY0ZSSUI?oc=5",
+      "id": "490c66e2ccd3cb293b",
+      "title": "iPad Air OLED 2027, launch expected in the first half and Apple rejects BOE's production plan - Meteora Web",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmFnZ0JQdlBCLVBEUlFHWFE0alVUcEdMOVRjSjNtZlNleHI4VmNtWlIzTVFMZXliZUw2RkU0b2p2YzRSNXpMZXpQeldBZ1ZnR1ZMUDNsVVBQU184QXZscHJoQVduQ0RkenZ3MkdhWTV2Wk1VbldBOXBELW53SDR6ejdqVktIejdRR3RCR0dJUkszdmQ1N2tHWU5oMWE0dV90?oc=5",
       "category": "TFT & LCD",
-      "source": "UdaipurTimes.com",
-      "published": "2026-12-24T05:42:15+00:00"
+      "source": "Meteora Web",
+      "published": "2026-12-24T07:13:57+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "77cd6c3cc614ec86df",
+      "title": "Harsh Goenka shares a Rs 4.5 crore folding TV that takes 45 seconds to unfold into a 137-inch 4K MicroLED - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNTTJRb1J6RzlON1plUHNzYndvYnJJT3BoLTBaeTYtZEJ6U3FEeXVpdWRDVm9ZVzBaQVc2LTNsMHJZSWxtZURLVUlXZVRNSGhfU0Y2Nm42b216YTlYNVplVDBKVl9UczdLanlDLVhURDQ1bWk4RVk0b2R4Wllfc09EQ1djRVBQVzRRUXV3TnZTeVcwbFlKZ1JHUnUydTY2ZFl1dHV6UnIwSzI3cUF6ZTlkU3YwSm13NWlZTkhKLUFXU0cxOXdMSkItTkRKbk5tTVdqamt6Z1BDYUh4bWNrTTJxdnBfZ2U0Z19qdkhLMkpOQi1ZckYyaWVmbGdpY1MtakR5SU12bGVCNXNKSVJITmxCN2RXZEh4TS16QXNtelB2TVo0ck5NZ0dqN1hPNmJxY0RpdEZ4ZkRaWTY5X28zcG1EczZyeUp4T0lnOHJMX9IB0gJBVV95cUxONXptaUItbHlCOWU3MDc2b012VDIzVEp5ZHVZTWRjMWQ0NFRERzk0RjRrd3ZPWnp5WkFZQ2lJTV9KOUFWb25NWGR0LV9KT2R4d3RCNDBrUEM2R3RDdVQ5QjRzNXBIaHVocjRzSVdqejk3R3lmUVJsMTdsYW4zaEdnV2VubFV6VE5jQUxQTm96Qk9CMnJKRHE4Nlp3NzFGZ0FKT0Izdk9rRHdVbHZyWWpuLTlGYmY3TU5QUlY1UGVZalhiRFlocUhzeFljZm9LcE1QakdXd1lnQ0YzUUVyczJESVdFUTVxOFRnTGkweE9kYS1OakdIeVJUbXNvYktobXZydkR3QlNTSjNjMFVYRkJhQmtYdU1QeEUzN29TeFBTaGFuNmNlbTM1WDV6TlBkcTlSbndmNTc4LWJSeTU1N1RtZlNIX3g2OHp6c0JxcDJhT3ppQQ?oc=5",
+      "category": "MicroLED",
+      "source": "The Economic Times",
+      "published": "2026-12-24T05:31:52+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to brightness, contrast and backlight architecture.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "d94e047360fbc8f330",
@@ -183,7 +345,12 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWpDVF9MMzZRU1FYVDRVekFQZ2RFVDBGNUp1RmQ1MEJud3dLOXBNdFo2VE1mNEVzSWdqV3VpRjdoN255M2FiLXpmSG1BbDUzWFNldE82aGVHb1BrS0p3SlBlenEzbDNrUFBQTFBHZTFwcmNhazZlMHE2YlV2YzMxX1puZ2g0V29qQzZHY0RTVk0tUjg?oc=5",
       "category": "OLED",
       "source": "digitimes",
-      "published": "2026-12-24T04:27:23+00:00"
+      "published": "2026-12-24T04:27:23+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "49105500c1da52c140",
@@ -191,7 +358,25 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFhfb01hb3NiU09BaVJkejBGV3N6Vk5laHVzblJrS01YanBweV8yOU1ZeDMwNVpicTFWbm53WElnVFRFOHIweU1TcWQtX3lpQ1M3RlJUUEo0UnNpMmFjQVNHYXBzaEFGTFY4SWV2dER1SDhmaUpEREFQaFpFTlIzUXowSWR0bUZ1S2ZBZnlQZ1ZqMDVSbklNU0tDY3dham9EVVlfR1gyVXdDUzhQWGtabzFJa3dRZzBpcnJ4WHNhbk5OZw?oc=5",
       "category": "TFT & LCD",
       "source": "EIN News",
-      "published": "2026-12-24T02:53:00+00:00"
+      "published": "2026-12-24T02:53:00+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "c13ecb39c57b85d989",
+      "title": "TSONT Advances 2.31-Inch Display Manufacturing for Global Electronics Applications - EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZGc4SHlpTVNrMmxEZ1lHX0pwRUZEN1JfLVNFNk1MV1NLWkd3S1h2ODRkRnBmOEhPTV9odzJJWmt0cGFCQUo0Z1FfVUVUdTVXS1A0WjcyVnQzN1ZUQW0tY1ZZNGNYOVBvWU93UmJ3aWExbk1jYmo0SVVjemNnWFNvN0psTUMyeTJJZkwyemozTU11dDM3eDd5VlhyYjJQeUR0QVNsMVZuVVFwckFvQ0lMbFRVWWdveVRLVmd0elpKcThxQ18wVWZRRQ?oc=5",
+      "category": "TFT & LCD",
+      "source": "EIN Presswire",
+      "published": "2026-12-24T02:53:00+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "d7154a7a13da798c51",
@@ -199,23 +384,38 @@
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGtHQnRKRnhfOENseGdHU190aGNLRDY4akw5OU80VnhtT01qZTlhV2REYVZKRnRLVHlXZVFKd1FCenpkNkQtVGxtbTJWQ1F1SzlYR2hrX2FYbTZubG9wbWUybnRnb1dCam1XT3FyaDRzbUhkbkdtZ2xfcUVPWTlyLW1POU9mWlg4NFd5cmc1TGRFa0ZnRzczTU1qTG5ZaHE2T2w4Ukw0WGdwU0llUndqeExkcDlnSDB1U2h6UzhucWkxZ0dBN3J4UlJVZm9yRzlxcEZfaURKa9IB3AFBVV95cUxQRld6V0xqdjBubkZjb25DeU1SZDhYX3FLSHpqczNLRnlEYk5MNmIydDhjeFJVQ1gyNTFkWTBLVWZzV2RabDJpS1A3TXFMMFRlZDEwTVFRdWVLRlFVT1czNWVEcmJ1bDBOMlJ5T0hUek1PZnlZdDFnRnZuelJYaFgzLWJCMTN4QTFEM2pITDZEMnc1MHNsbEZqNGFNT3NSZjlycjQ2VERJY3dLSjQ4YW5Vc0N2d09DVGRhMXBZQ0JwUFVjejluRWNOdEVmY2hzWm9lc2wwSmpDbUctTXRT?oc=5",
       "category": "TFT & LCD",
       "source": "ET Auto",
-      "published": "2026-12-24T00:19:00+00:00"
+      "published": "2026-12-24T00:19:00+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "b0eae4f7504a00f800",
-      "title": "Teardown: Samsung Galaxy Z Fold 5G - TechInsights",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRV3pMUVJ5YS1KTnhkR3FGZVI5M0dnbGJyeWNRUGsyenNmYTMzZFBmLW9IRlNGemZtYzRfNXliYUxfdElUd1IwUGg3R3JEY1E2U1A1c2owNUNEYVVZeU51R01qNnd1Tjh0VEctZ0ZZUGxBdTFnanc?oc=5",
-      "category": "OLED",
-      "source": "TechInsights",
-      "published": "2026-12-23T17:55:12+00:00"
+      "id": "f65ec3655f0395de44",
+      "title": "Korean and Chinese OLED makers pursue different paths to cut costs - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rV3BibXM3QndDaXFnNmJNUGNpbGdFOWpCQ0Y2eG5JeEY3eUJyVHBvbGpFSU1fbkMtS01HelJKb0VLX290RlRoVGxGM2tMN0dnQXVnUTFFUUxVX3ZFWnlMb19PdjJzRklZVHIxY0V6WXBxbVFYWjFlTmt30gGOAUFVX3lxTE15Zk9pWWc1RmExRjdfTDVrcHdYLWhURlVzb3BZTHJKMlNrcXRjV1JuRHRaSkFpbzN3NVdBd1BHMm5wdVZLZko5aDZlV0FMdTludzV1MXdWQzc2aWVBYVJELW1sMkFWOFR6S3Zfc2k1M1RvRU9VQ3hTM0l1T3RCamFfUlNBUXhRZWhlZ29hUkE?oc=5",
+      "category": "TFT & LCD",
+      "source": "Chosunbiz",
+      "published": "2026-12-23T21:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "dba5b265f6bba61ef3",
-      "title": "Samsung revealed the future of TVs in “Ultra-Small Micro-LED” plans – here’s why it matters - T3",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclNfcHFQZ1ZmT0g2bW1PN015S1duREtQZXRLQjVJQU1sLTdOTjlveDUzOFNaLVBSanByOGhXM1dPcEZwOGlLQ3dSay1JRmJCLVZxdlhhbmlMYlp4NjhYd25pSWhybi05M3p4TkpoakVac2xHYkNGRjJrOGR3emUycDhNekJIamNxWEw4V2x3YXg3MVFPeVJ0N185d25SWmJpMWsxdnZmb2NnSEx1Ulc0RTExVEo?oc=5",
-      "category": "MicroLED",
-      "source": "T3",
-      "published": "2026-12-23T17:00:00+00:00"
+      "id": "7c0bc2e2dae9c439d7",
+      "title": "Apple Rejects BOE’s Two-Factory OLED Plan for 2027 iPad Air - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLU4teDJrOE1rekdDakk4dTFDVnhLNmhVZDAyUHBwNzBmcDIzQUFmUmxXNVJtSXdNTWE5ZlF6WHNWbk9VbEhEdkdvV0dnQXEtbEF0bEk5T2tRRG5SdDNLbE1VTVZhUzNOU0l4ajdqbDFycTFSX2x6aXU3Q0hiMVV0UGxvMlYwbTVJc09xZUQ3bE4xeWozbDU4?oc=5",
+      "category": "TFT & LCD",
+      "source": "The Mac Observer",
+      "published": "2026-12-23T14:04:32+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "1d425371ea6102abf8",
@@ -223,7 +423,12 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFBRVjl2V1l3Z09xZk1NWWRuckFTY2pxMG1KSjlKd285cGNlelJLcjhfaF92SVZJbW84SGdGcHZvU2hvczhlZTE3RFg4Nnp1R0xOM3h6bklvWW1rdWdRWmVvWFk1eFJSZTFjNFA4Wjh1dDlPemhzdXR0RXl4LVowRUZlMUVnQTNsRTJKcGVrNnVPdmV5Wi1UVVJ5cUZEY1I0YkJqQmdXbVlrZw?oc=5",
       "category": "TFT & LCD",
       "source": "News Karnataka",
-      "published": "2026-12-23T12:45:58+00:00"
+      "published": "2026-12-23T12:45:58+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "480b95338485612793",
@@ -231,7 +436,12 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ2NRQndRSDdYdHBhRXo1cVJ3czJIZ0VFa3ZQMnA3S3ViNGVLbEluT0ozZGR1RTZydm9oN1lNeTBXM21TVzBGUWV5NmpCaHRLNXZEMnFxWkdLcGoxb09sdEFTSUI4NzdYc0dVejJDeVhVRmZyX05IMmgxTlkxU05pbGN3MEZoa0trRVRITkYtWXVFU2ZHVGVPWXJUb3c?oc=5",
       "category": "MicroLED",
       "source": "T3",
-      "published": "2026-12-23T12:00:00+00:00"
+      "published": "2026-12-23T12:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "15a971976acdeea623",
@@ -239,7 +449,12 @@
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkE3NzU1Q3pkUXI0b0hUY0xaRVg5d3kydUNIRjQ1YmMwV1BZNmpMT3ZEX1p4c1h4OXUxNE1kV2FvNUM5WEd4RXZFZGsxWWM3b1l1UnVIWVlwUmxhVmFDQ3VWeXBTOW8zQUxwNV9Uakg1N3VpdDVrV20zRFlXazNGeWk2cW55MnU0aUd5QnJlMndFejhpN0taZDJoSUFwVG4wT1M0em54SE1pakVPYWdZaUVuTWhXOHJBRjdyZUxBMExBbzNzcnZBWXN3NXlCTDhoQ1Jmc0Y4T1hFRDZJTDNR0gHnAUFVX3lxTE1NUHg0TFVhWjRlWXpUd29hZ1VVMDR3SllzYU95bnFtTkIxd3kwVTR2R1paODJoMDgyMFM5T1cyRlhhNHZBdGFLZnhWeVIwbnczRGZzU1FXc1pxNzN0Slh3V2Vzd3VxMm5OeDNuckt3VXpiM2x5NWk1NGhnZ0J3VlFZUlNaUWV0cm5YWVdQd25PdFJHT2gzQ3EyVnNrYmE2a00wWlVHVndybGM2WFFBNU5Nc25mcGFqLWt3X3oyUUNuXzVmbmtQaWZvMjE1cjBYMzJ2VXlZODFEYUk1b1plWW1HU1BSNGtwYw?oc=5",
       "category": "TFT & LCD",
       "source": "CarAndBike",
-      "published": "2026-12-23T10:39:51+00:00"
+      "published": "2026-12-23T10:39:51+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "fa70c2e0bfe2170a83",
@@ -247,7 +462,12 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmh3X21CekM4RURhaGtLemtUS2QtUURaUFRGRDFzeHIyTjNwR1laVmFiMjJUeWZRUUVFdXpXNEJSc0RvMThpNnB3QlBMbHdGS1RXZlh0MjhVWlBES0hKTHo2cWNENUJDMHFOZ09NNTZxbUxqcjkwc01od0cwaGVMVGpBbkJmRFYyLW12c0d4N0VoTGlKYmtRcVZsWWFuVmNESW9MazNKTkxxelEwWEo0Q21nWEJCMXRKSWJoMWU0TkRGYTZsTDZTc2dNSFXSAdIBQVVfeXFMTjR4Zm13M2pMX3JzZUdWWHhyRDVtM1VNRERjVEI0WTcyZ2pnR2luQkRZVnJyMUx4aWs3dzZndGNwRklha0dNZFcxTlZoR05KRjZ0cGRzX2MtaTJ3Z1d6ZE9Pa2M4Wmptd2N4cDdzZy1CR1VnQVZKMTMza1V6U1FZZUdOT1pvUW9GaWRfNjVnUXEtOFl4ejk4UFFoZy12Q09ZUkQ3TjJSaXpPODRYWUpSSDFlZEQ1dEJmOXhzMkFJODRFWXBEdTUtNUFvdXJRS1RDblRn?oc=5",
       "category": "TFT & LCD",
       "source": "India Today",
-      "published": "2026-12-23T09:26:42+00:00"
+      "published": "2026-12-23T09:26:42+00:00",
+      "priority": "Medium",
+      "relevance_score": 50,
+      "technical_insight": "Potential relevance to LCD panel development and display performance.",
+      "automotive_relevance": "Possible",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "01983e0c873108cdfb",
@@ -255,7 +475,12 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWEFGV1k5QTRTbGs4bW9hX1FQSWxGeEYyX3oyU1B6bFl6NDNiOFd4X2dDX0taWDVHRVR6Y0dxQkxxb1FFTm1ZSXl1UnVndUZ0aUJxNnNqaktZQjlmNWVCeHN1TGh3cVJBQUQzLThrZ2dzVmo1Qm5yay1keWZiTzJhNmxsc1ZmV29tQUJwMm9IR3NQZkltTFlBNg?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "a27631a48f432c463c",
@@ -263,7 +488,12 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qeHdkbDNWTXotZjZsMjctODJmSy05UXdHV3ZTTllBUll1dy1KcERYcnRBUFhwRmRjRDBabk9hNG1QckRVSWhSdGZLZlBoSEdRR0diWGZhclJIdEdYazJyUm1HME1WTDFsdmtnMmFLb21vdw?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "ab8faeeb7e6a6612be",
@@ -271,7 +501,12 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyR1hBMkdFV3FWdzlMdkl3TGlxM3BwUHZ5WmRLUXc4QmtzREtLak9tVGtsM1Y3aE1QbDFfQ2VldEt0NGY4dlpRZ3ZxcXZ1Z2lvLVlHUjhnTXVwU2pvcGdyd0JGbXhqV0ItQ0gwVWpiUkFDa21UX1E?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "7df85c9b183c9025f0",
@@ -279,7 +514,12 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV3VFWVYtQUpaazU2SFZDUkhNMnl3N2VPUU5BUFl1NEQtRnk5cncwdjNZbXBkTjRZWGhyeVp5bTlSYTNQYThTX2t4WFNVQUpJTmNiRDA5bEhadGpnNTIzMVg0bEw5TG92N0FqZW1n?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "056690e6b7fde41298",
@@ -287,7 +527,12 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenRHYVZUM2RWWE1JX29VNDlkbmdUbkQyNzlJZnJMZEZNc3VaQnVsWmFsdS0yWFhXU1NZUUJZdUU0ZUF4U2tlNEhCdnZPeHV1Y3FYY0lRbk5xYXBkOUUxb2NVRWxvaE9JYkJvdFBVZlNPWG5hRUtoWHBnMnlyVnpENVRmR2t2eHNtd1M5MTFwc1JSdw?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "ad435e899ebaf39b73",
@@ -295,7 +540,12 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vbE13VHVpYjd1SHBQaHVFSXZZOWVEQzctWWpDVTlFRTY1UEtzdWF5WmVsaXJIRVFOYVVRSVJnanVLOUVTZExqRmxoeWo2T3NDZDhtdDJtNG4tRm1RaHduaG5OWm5VVW13TXBvalVn?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T08:00:00+00:00"
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "605d04fdc6af6e5020",
@@ -303,15 +553,12 @@
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNQ1NkOENvcHdhX3l4VUNYYk5vUVJiUG83MGNKWjVKOWxTU2pwUlVmUG5JLVB4OEoyRWJnV050NUoxWjlrN3hGX1IwRXk0M3NWT0Y0Q2FtUHJFRGVsNl9VaVRXUGNuVHZkc2VYRV9SVHJ1RTVCU2dfV0V6SlhZaHdwN19HY1pYcHNpVS1ESm82ekRRTERHMEZabFRIZE9raDJHQXotaVVmUW9Hc0dEdTVqY0t6UHJpOHR6UXpwcWhvMnNXWWw0Q2pkcm9mUV9XWmd6VGY0NkJxam1fcEFGblRTeV9DcEwxUm5qRDUwVEFRR25VOWQzR1QyWlU3N2hmU2F0TXhLRjVMV1VMQVMtQVZ0bjhqWnBVR2pTVVpfVUZIbXVLUkU0d3NqSUJWR0dWdjl6Q3Z5U3o5ajl5N01JV3BZ?oc=5",
       "category": "TFT & LCD",
       "source": "TechPana",
-      "published": "2026-12-23T07:02:39+00:00"
-    },
-    {
-      "id": "822ad37cb6850b0ae7",
-      "title": "Hisense: RGB MiniLED with Cyan as the Fourth Primary Color - igor´sLAB",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb1h5OUFMdU9fWllzM1A2c0NrcHFBWUpaQlpUbV9sNjVScHF5eTRkUWJlVlZIVHloSy1PTG9PcjRWZW1zbnNuTFdQOHY0Nm8wSk5wTl94eVVJblFHd0o1SEtmcjlXQmhFM1VSa3FaY0dzYVp0YVYtcmlxdjVNTkdtVnlRdw?oc=5",
-      "category": "MicroLED",
-      "source": "igor´sLAB",
-      "published": "2026-12-23T05:00:00+00:00"
+      "published": "2026-12-23T07:02:39+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to display technology development; review the source for details.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
       "id": "e7af648cefbb750d3c",
@@ -319,15 +566,38 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM19MRmZ3RnlvVFdZbmtRUFlxYnkxb2sxS3ktal8xSTgyTmZJM3REbjJ2bnN1MmRBMUFLQzRsZFJWazN2R3BPa0ZZNk5FTWtQREVZRE5pMkZHbTYwbUozdmI2bTNaZnh1TWZTVmd2UTY5Ny0tVll4R2NkT1BTRlFvbWdmZS1WNDk4T0FyTVVlMWVSZDBJYVN2QUYtdGg1UTF5bl8zRHZ6VUI?oc=5",
       "category": "OLED",
       "source": "OLED-Info",
-      "published": "2026-12-23T04:00:04+00:00"
+      "published": "2026-12-23T04:00:04+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
-      "id": "86e8d41c8af18340b9",
-      "title": "Chips to AI, India advances digital transformation, tech self-reliance in 2026 - IANS LIVE",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQME5EVGlrdGY2eV90aVdWTjM5QnFmVjB5YlhfT2hER3dLMnhmUEltUk5NWWlVZEdFdVAxR3haaUVrV2FIVTZGbDBRMWdxZnRsaU8zNVMyNmVBbGdaMkJRVXZNMjNIUGhtNTJnRmJxRXduZzh6XzkxVzdPUHZSaDdfeWstdER2TWZPZEJ0OUZiZFFkSFF6WkIwQy1RWW5iMThBVGQtOUllcC04M2gyeHMwY0NEMTZYbnV2b3FkZW1B?oc=5",
-      "category": "MicroLED",
-      "source": "IANS LIVE",
-      "published": "2026-12-23T03:59:00+00:00"
+      "id": "3c21a7cc18f12c060d",
+      "title": "Samsung Display to begin mass production of 83-inch QD-OLED in January - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zSUZNdHZLTGJ4TDFicHZ6c2l5RERrbHhMTWdodXpIOW91d3NhWjY2ZnR4dUU3NGNUTlNRYm93VFo2aF9veFp6QUNibjNjOWd3cDVUczlXdw?oc=5",
+      "category": "TFT & LCD",
+      "source": "헤럴드경제",
+      "published": "2026-12-23T00:15:07+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "11003aad6d04ac7e59",
+      "title": "CES 2027: Samsung Display to unveil 5,200-nit QD-OLED TV panel - عرب هاردوير",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83WlNmX1hfV0pxa1FmSGlRZ0Z5Z3RUSzdsdU9KV05oVXI5b2g0TEpYc1UyckdlWGZsaDRwQ2pmZ1RoQzByWk81T2RJSWU2SDlsYWRQRExQR3lHZU4tSS1aXzN0OG91dnY3MGVJSDBHZjgwNDh5?oc=5",
+      "category": "TFT & LCD",
+      "source": "عرب هاردوير",
+      "published": "2026-12-22T18:45:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
     }
   ]
 }
