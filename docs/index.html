@@ -152,3 +152,179 @@ a{color:#086c93}
 Priority and technical insights are based on headline keywords.
 They are not verified full-article summaries.
 Always check the original
+news source.
+</p>
+
+</main>
+<script>
+const list = document.getElementById("articles");
+const status = document.getElementById("status");
+const search = document.getElementById("search");
+const category = document.getElementById("category");
+const priority = document.getElementById("priority");
+const automotive = document.getElementById("automotive");
+
+let all = [];
+
+function element(tag, text, className) {
+  const e = document.createElement(tag);
+  e.textContent = text || "";
+  if (className) e.className = className;
+  return e;
+}
+
+function render() {
+  const q = search.value.toLowerCase().trim();
+
+  const filtered = all.filter(x =>
+    (!category.value || x.category === category.value) &&
+    (!priority.value || x.priority === priority.value) &&
+    (!automotive.value ||
+      x.automotive_relevance === automotive.value) &&
+    (!q || [
+      x.title,
+      x.source,
+      x.category,
+      x.technical_insight
+    ].join(" ").toLowerCase().includes(q))
+  );
+
+  status.textContent = filtered.length + " articles found";
+  list.replaceChildren();
+
+  if (!filtered.length) {
+    list.append(element("p", "No matching articles."));
+    return;
+  }
+
+  filtered.slice(0, 150).forEach(x => {
+    const card = element("article", "", "card");
+    const badges = element("div", "", "badges");
+
+    badges.append(
+      element("span", x.category || "Display", "badge")
+    );
+
+    badges.append(
+      element(
+        "span",
+        (x.priority || "Unrated") + " Priority",
+        "badge " + (x.priority || "").toLowerCase()
+      )
+    );
+
+    badges.append(
+      element(
+        "span",
+        "Automotive: " +
+          (x.automotive_relevance || "Not assessed"),
+        "badge"
+      )
+    );
+
+    const heading = element("h2", "");
+    const link = element(
+      "a",
+      x.title || "Untitled article"
+    );
+
+    try {
+      const url = new URL(x.url);
+
+      if (
+        url.protocol === "https:" ||
+        url.protocol === "http:"
+      ) {
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      }
+    } catch (e) {}
+
+    heading.append(link);
+
+    const date = new Date(x.published);
+
+    const dateText = Number.isFinite(date.getTime())
+      ? date.toLocaleDateString("en-IN")
+      : "";
+
+    const meta = element(
+      "p",
+      (x.source || "Unknown source") + " | " + dateText,
+      "meta"
+    );
+
+    card.append(badges, heading, meta);
+
+    if (x.technical_insight) {
+      const insight = element(
+        "div",
+        x.technical_insight,
+        "insight"
+      );
+
+      card.append(insight);
+    }
+
+    list.append(card);
+  });
+}
+
+fetch("news.json", { cache: "no-store" })
+  .then(r => {
+    if (!r.ok) {
+      throw Error("Unable to load news");
+    }
+
+    return r.json();
+  })
+  .then(data => {
+    all = Array.isArray(data.articles)
+      ? data.articles
+      : [];
+
+    all.sort((a, b) =>
+      (b.published || "").localeCompare(
+        a.published || ""
+      )
+    );
+
+    const categories = [
+      ...new Set(
+        all.map(x => x.category).filter(Boolean)
+      )
+    ].sort();
+
+    categories.forEach(c => {
+      const option = element("option", c);
+      option.value = c;
+      category.append(option);
+    });
+
+    document.getElementById("total").textContent =
+      all.length;
+
+    document.getElementById("high").textContent =
+      all.filter(x => x.priority === "High").length;
+
+    document.getElementById("auto").textContent =
+      all.filter(
+        x => x.automotive_relevance === "High"
+      ).length;
+
+    render();
+  })
+  .catch(e => {
+    status.textContent =
+      "Error loading news: " + e.message;
+  });
+
+search.addEventListener("input", render);
+category.addEventListener("change", render);
+priority.addEventListener("change", render);
+automotive.addEventListener("change", render);
+</script>
+
+</body>
+</html>
