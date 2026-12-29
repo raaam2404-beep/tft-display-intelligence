@@ -1,1 +1,154 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TFT Display Intelligence Hub</title><style>body{margin:0;background:#f3f6fb;color:#14243b;font:16px system-ui,sans-serif}header{background:linear-gradient(120deg,#0b2447,#126f93);color:white;padding:42px max(22px,calc((100vw - 1000px)/2))}h1{margin:0;font-size:clamp(26px,4vw,42px)}header p{opacity:.9}main{max-width:1000px;margin:24px auto;padding:0 18px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}input,select{font:inherit;padding:12px;border:1px solid #c9d6e4;border-radius:10px;background:white;max-width:100%}input{flex:1;min-width:200px}.card{background:white;padding:20px;margin:12px 0;border:1px solid #e0e8f1;border-radius:14px;box-shadow:0 3px 12px #1232}.tag{display:inline-block;background:#e4f3f9;color:#145c75;padding:5px 10px;border-radius:30px;font-size:13px}h2{font-size:20px;margin:12px 0}a{color:#07658e}small{color:#52657b}#status{margin-bottom:15px;color:#52657b}</style><header><h1>TFT Display Intelligence Hub</h1><p>Global display technology developments, curated by topic and linked to original reporting.</p></header><main><div class="controls"><input id="search" aria-label="Search articles" placeholder="Search technology, company or headline"><select id="category" aria-label="Category"><option value="">All categories</option></select></div><p id="status" aria-live="polite">Loading articles...</p><div id="articles"></div></main><script>const root=document.getElementById('articles'),status=document.getElementById('status'),search=document.getElementById('search'),category=document.getElementById('category');let all=[];function render(){let q=search.value.toLowerCase().trim(),c=category.value;let matches=all.filter(x=>(!c||x.category===c)&&(!q||(x.title+' '+x.source+' '+x.category).toLowerCase().includes(q)));root.replaceChildren();status.textContent=matches.length+' articles found';for(let x of matches.slice(0,100)){let card=document.createElement('article');card.className='card';let tag=document.createElement('span');tag.className='tag';tag.textContent=x.category;let h=document.createElement('h2'),a=document.createElement('a');a.href=x.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=x.title;h.append(a);let meta=document.createElement('small');meta.textContent=x.source+' | '+new Date(x.published).toLocaleDateString('en-IN',{dateStyle:'medium'});card.append(tag,h,meta);root.append(card)}}fetch('news.json').then(r=>{if(!r.ok)throw Error('No feed');return r.json()}).then(d=>{all=d.articles||[];for(let c of [...new Set(all.map(x=>x.category))].sort()){let o=document.createElement('option');o.value=o.textContent=c;category.append(o)}render()}).catch(()=>status.textContent='No news loaded yet. Run the scheduled collector first.');search.addEventListener('input',render);category.addEventListener('change',render);</script></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TFT Display Intelligence Hub V2</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6fb;
+ color:#172b47;
+}
+header{
+ background:linear-gradient(120deg,#102846,#075a7d);
+ color:white;
+ padding:35px 6%;
+}
+h1{margin:0;font-size:32px}
+header p{color:#dceef7}
+main{max-width:1100px;margin:auto;padding:20px}
+
+.stats{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:12px;
+ margin-bottom:20px;
+}
+.stat{
+ background:white;
+ padding:18px;
+ border-radius:12px;
+ border:1px solid #dce5f0;
+}
+.stat strong{display:block;font-size:28px}
+.stat span{font-size:13px;color:#52647c}
+
+.filters{
+ display:grid;
+ grid-template-columns:2fr 1fr 1fr 1fr;
+ gap:10px;
+ margin-bottom:20px;
+}
+input,select{
+ width:100%;
+ min-width:0;
+ padding:12px;
+ border:1px solid #bdccdc;
+ border-radius:8px;
+ font-size:15px;
+ background:white;
+}
+
+.card{
+ background:white;
+ padding:20px;
+ margin-bottom:14px;
+ border-radius:12px;
+ border:1px solid #dce5f0;
+}
+.badges{display:flex;gap:7px;flex-wrap:wrap}
+.badge{
+ padding:6px 10px;
+ border-radius:20px;
+ font-size:12px;
+ background:#e4f0f8;
+ color:#20577a;
+}
+.high{background:#fce5e5;color:#9d2424}
+.medium{background:#fff1d6;color:#8c5600}
+.low{background:#e7f3e9;color:#27683a}
+
+h2{font-size:19px}
+a{color:#086c93}
+.meta{font-size:13px;color:#52647c}
+.insight{
+ margin-top:14px;
+ padding:13px;
+ background:#f0f8fb;
+ border-left:3px solid #3a9dbd;
+ border-radius:5px;
+}
+.note{font-size:13px;color:#52647c}
+#status{margin-bottom:15px;color:#52647c}
+
+@media(max-width:700px){
+ .filters{grid-template-columns:1fr 1fr}
+ .filters input{grid-column:1/-1}
+ .stats{gap:6px}
+ .stat{padding:10px}
+ .stat strong{font-size:23px}
+}
+@media(max-width:390px){
+ .filters{grid-template-columns:1fr}
+ .filters input{grid-column:auto}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TFT Display Intelligence Hub</h1>
+<p>Engineering-focused display technology news and insights</p>
+</header>
+
+<main>
+
+<section class="stats">
+ <div class="stat">
+  <strong id="total">0</strong>
+  <span>Total Articles</span>
+ </div>
+ <div class="stat">
+  <strong id="high">0</strong>
+  <span>High Priority</span>
+ </div>
+ <div class="stat">
+  <strong id="auto">0</strong>
+  <span>High Automotive Relevance</span>
+ </div>
+</section>
+
+<section class="filters">
+ <input id="search" placeholder="Search TFT, IGZO, bonding...">
+
+ <select id="category">
+  <option value="">All Technologies</option>
+ </select>
+
+ <select id="priority">
+  <option value="">All Priorities</option>
+  <option>High</option>
+  <option>Medium</option>
+  <option>Low</option>
+ </select>
+
+ <select id="automotive">
+  <option value="">All Automotive Relevance</option>
+  <option>High</option>
+  <option>Possible</option>
+  <option>Not established</option>
+ </select>
+</section>
+
+<p id="status">Loading news...</p>
+<div id="articles"></div>
+
+<p class="note">
+Priority and technical insights are based on headline keywords.
+They are not verified full-article summaries.
+Always check the original
