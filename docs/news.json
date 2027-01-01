@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-31T03:22:33.370282+00:00",
+  "updated": "2027-01-01T03:20:21.722455+00:00",
   "articles": [
+    {
+      "id": "94b311b9bd425e213f",
+      "title": "Samsung Display Bets €210 Million on MicroLED as the Battle Beyond OLED Intensifies - eCoustics",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdGMyNl9SbGFaSS1aT1FaN2NpRkxXQ0d2VWFldXo2N184OVlJRlFNdEhuWE8yUVRVY1Frd0hvWUwtR2t4Z1UxaHpSaG45REJpWkRiVDNoOHo5NHNkb2JnQ3FxMTdFNVhBNnRVS2IyZ2dfY2Rfd2NDSU12UE1zdV9RM1FsQQ?oc=5",
+      "category": "MicroLED",
+      "source": "eCoustics",
+      "published": "2026-12-31T20:01:59+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to brightness, contrast and backlight architecture.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "4163250a5651e18c74",
+      "title": "Rankings of smart cockpit component suppliers in China (Jan. - Oct. 2026): integrated LCD instrument cluster market matures | Gasgoo Automotive Research Institute - Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOZnJDZlpCNkswU2Mxd0ItaENmcmhaOTNzdE9Wb1Fqa2dfdkttSVdJTHZNTW0wMVNWSjZWcmZUeFNSdG42SXpVWUJPYVJSV3d2bmZaNFJXZ3JydzFaQ2l6bDk3a0MzZXp6S0FnanZCWkZTWThKcE5lN2RzUEw0NU9kRHFNUzM3dWpKaVExVDBpbXdsdlFSOTRkS3VyTVNpaF83QWE2dFREOHcyTFFXSV83TmFIMnAzaXZXRUZ1VXdIRDNMWXBKYWh0RmthemZxLW1USEdnVHlGTFl6ZGw5bURDcFFlQUtQNlpPbnFicE9qRmdkR1M5TUxaLU1oWjA2WG5rUlMwcHJkaXRPV0ZOejFaQ0x5Zlg0eHdHVmVsWVN4QkE1Z0tXLWJKblBnbXcta01iNGdPUmxHNTd6Z2c?oc=5",
+      "category": "Automotive",
+      "source": "Gasgoo",
+      "published": "2026-12-31T06:34:11+00:00",
+      "priority": "High",
+      "relevance_score": 90,
+      "technical_insight": "Potential relevance to automotive display integration and operating requirements.",
+      "automotive_relevance": "High",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
     {
       "id": "665459b8c4147da3f4",
       "title": "TCL signals plans to enter the OLED TV market, but launch may still be some way off - Tech Edition",
@@ -50,6 +76,19 @@
       "priority": "Medium",
       "relevance_score": 50,
       "technical_insight": "Potential relevance to display supply chain and manufacturing capability.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "0daff9b8e5c63099c4",
+      "title": "QLED vs. OLED (2026): Which TV Is Better? - CNET",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uckktZUxPRnViOS1VdkJrc2V4RTJyYTZpRVlfbXU3bXNpS3lGVElTaXpsVXh3ZXpiUDZsWFZ2TlJxRVFJX2JlTGVydHRmaE9Kc1BfSXlQRW9Jd2NVTmJpMndDVGFFRU5aX3c?oc=5",
+      "category": "MicroLED",
+      "source": "CNET",
+      "published": "2026-12-29T14:24:00+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
       "automotive_relevance": "Not established",
       "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
