@@ -1,6 +1,32 @@
 {
-  "updated": "2027-01-01T03:20:21.722455+00:00",
+  "updated": "2027-01-02T03:15:12.384989+00:00",
   "articles": [
+    {
+      "id": "aa087642dc67d86066",
+      "title": "CES 2027 TVs compared: OLED, Mini LED and four-colour RGB - Gizmo Times",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IdXVJWEcwRjJNb3llaFpIb2xnYktza1lrWXUxYW43dGJ2UEgxWlpRUEhGaXZEaVFkMmkwUHEyaDY0Nkd2M1kzdEppd3dKc2VXajVER28tdnlSeVlfcWNqN1gweFJQcUtpanIzdkZzb1hzMTZFaHJmNk9yUQ?oc=5",
+      "category": "TFT & LCD",
+      "source": "Gizmo Times",
+      "published": "2027-01-02T02:05:08+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to brightness, contrast and backlight architecture.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "0fd94a84ce3c00cb9e",
+      "title": "MSI PRO MAX OLED 271UPJW12 Is The World’s First 27-inch 4K 120 Hz Inkjet-Printed OLED With RGB Strip Layout, Officially Priced At $599 - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ueWlXYXhmXzZheng5el9fVnA0UnhLZ1VMSGlXVDQtS3ZlV0Q1OGFKNDFSVERaaHBVZGVEVlRMb0NFMDd2WWJ2bGNhOHpJdHdWYWlfTVlmN3hoVlpQaUlyN0RMMlNwVGotYm9QN2Q2T2poUdIBd0FVX3lxTE9mb2d5NWdoV2dqdnBmY09mczl0TllzQm9CN3oxbF90T1lQcU84alNGMVJtaG9jeEs2MThST08tbDZ2SkRta2cwR0c5Y1Y3Z2ljNE9tSjhiTTRaenhFRUxDYWZtNG8wTVVSdHU0VkpGX0hOa3N1SFBv?oc=5",
+      "category": "TFT & LCD",
+      "source": "Wccftech",
+      "published": "2027-01-01T15:48:31+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
     {
       "id": "94b311b9bd425e213f",
       "title": "Samsung Display Bets €210 Million on MicroLED as the Battle Beyond OLED Intensifies - eCoustics",
@@ -25,6 +51,19 @@
       "relevance_score": 90,
       "technical_insight": "Potential relevance to automotive display integration and operating requirements.",
       "automotive_relevance": "High",
+      "insight_basis": "Headline keyword assessment, not a verified article summary"
+    },
+    {
+      "id": "271ae1146c88448a31",
+      "title": "LG Display Announces Brighter, More Affordable 97-Inch OLED TV Screen - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHA1UkhyOVBjdWNtMVVoQWRPS2JmS0V1akxIUmtYWnByXy0yd1VaUHMweE5ONGhMeDdPcHRkRHRfWVZ6Wmc4M1F2bzRKNzFOS2NKZjJvVFVveS1pVUJ2NkM2b1RFSWhyc3piZXRGM1I2YnNGTFgyaWE5Y201b1Q2am53VDVFczZuTDMxU2RnTkxOcjJnb194RV8zZ3BZeHAxMmRZbjAyeURTX3hwUHVSVHg2UGNZMWxHemdEQw?oc=5",
+      "category": "TFT & LCD",
+      "source": "Forbes",
+      "published": "2026-12-30T16:18:58+00:00",
+      "priority": "Low",
+      "relevance_score": 35,
+      "technical_insight": "Potential relevance to emissive display technology and module design.",
+      "automotive_relevance": "Not established",
       "insight_basis": "Headline keyword assessment, not a verified article summary"
     },
     {
